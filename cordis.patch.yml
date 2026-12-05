@@ -1,0 +1,6 @@
+# dsh-session-click-delay bundle patch: inserts the plugin row into the profile
+# roster. There is no node half to speak of - the whole feature is a capture-phase
+# click listener in the browser - but the row is what lets the profile turn it off.
+- insert:
+    - id: session-click-delay
+      name: 'dsh-session-click-delay'
