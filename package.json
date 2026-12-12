@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-click-delay",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "侧栏会话行的第一次点击先驻留一下，让双击有机会触发 DSH 自己的改名；不提供任何改名界面。",
   "type": "module",
   "main": "index.js",

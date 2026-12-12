@@ -31,7 +31,7 @@ window.__ModuleLoader__.load({
     /** Where the hold length lives. Shared with the settings card. */
     const HOLD_KEY = 'dsh-session-click-delay:hold-ms'
     /** Tuned default, and the fallback for an unreadable store. */
-    const HOLD_DEFAULT = 120
+    const HOLD_DEFAULT = 250
     /** 0 turns the gate off; 600 is the top of the useful range. */
     const HOLD_MIN = 0
     const HOLD_MAX = 600

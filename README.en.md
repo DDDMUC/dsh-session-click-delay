@@ -34,7 +34,7 @@ The dialog belongs to DSH. This plugin only makes sure the gesture reaches it.
 
 | Setting | Default | Range | Meaning |
 |---|---|---|---|
-| Click delay | 120 ms | 0-600 | How long the first click is held; **0 turns it off** |
+| Click delay | 250 ms | 0-600 | How long the first click is held; **0 turns it off** |
 
 Stored in `localStorage` under `dsh-session-click-delay:hold-ms`; the next click reads it,
 so no reload is needed.
