@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.0.2
+
+**作者署名改为 DDDMUC。**
+
+
+`package.json` 的 author 从「暮迟」改成 `DDDMUC`，仓库提交作者一并同步。
+
+**发布内容没有代码变化。**
+
 ## 0.0.1
 
 首次发布。从 `dsh-session-inline-rename` 里拆出来。
